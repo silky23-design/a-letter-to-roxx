@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A letter for Eren</title>
+<meta name="claude:search" content="An animated digital letter on a blue night sky. Tap the stamped, sealed envelope to open a nearly full-screen letter. Cats blink, wag their tails and react to taps, with floating hearts and twinkling stars.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:'Cormorant Garamond',Georgia,serif;background:linear-gradient(165deg,#0b1a45,#1f4a8f 40%,#5b93d6 72%,#bfe0ff);background-size:100% 160%;animation:sky 14s ease-in-out infinite alternate;color:#fff}
+@keyframes sky{to{background-position:0 100%}}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px dashed #fff;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#fx i{position:absolute;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.5)}}
+#fx b{position:absolute;bottom:-30px;font-weight:400;animation:up linear infinite;opacity:.6}
+@keyframes up{50%{translate:26px}to{transform:translateY(-115vh) rotate(40deg)}}
+.moon{position:fixed;top:5vh;right:8vw;width:64px;height:64px;border-radius:50%;box-shadow:-16px 10px 0 0 #fdf3d0;transform:rotate(-10deg);filter:drop-shadow(0 0 16px #fdf3d0aa)}
+</style>
+<div id="fx" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"></div>
+
+<style>
+main{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;transition:opacity .5s,transform .5s}
+body.open main{opacity:0;transform:scale(1.1);pointer-events:none}
+h1{font-size:clamp(30px,8vw,46px);margin-bottom:84px;text-align:center;text-shadow:0 2px 14px #0b1a4588}
+.wrap{position:relative;width:min(86vw,400px);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.env{display:block;position:relative;width:100%;aspect-ratio:3/2;border-radius:10px;background:#e8f2ff;box-shadow:0 24px 50px #07123580;perspective:900px}
+.env svg{position:absolute;inset:0;width:100%;height:100%}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;background:#cfe2fb;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:2}
+.opening .flap{transform:rotateX(180deg);z-index:0}
+.peek{position:absolute;left:8%;right:8%;top:8%;height:80%;background:#fffaf0;border-radius:6px;transition:transform .6s .55s}
+.opening .peek{transform:translateY(-55%)}
+.seal{position:absolute;left:50%;top:56%;width:62px;height:62px;margin:-31px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6ea0e8,#1f4a8f);box-shadow:0 4px 10px #07123566;z-index:3;display:grid;place-items:center;animation:beat 1.8s ease-in-out infinite;transition:opacity .3s,scale .3s}
+@keyframes beat{50%{transform:scale(1.1)}}
+.opening .seal{opacity:0;scale:1.6}
+.stamp{position:absolute;width:58px;height:68px;padding:5px;background:radial-gradient(circle,transparent 3px,#fff 3.5px) -5px -5px/10px 10px;filter:drop-shadow(0 3px 4px #0005);z-index:4}
+.stamp span{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#2e62ad;color:#fff;font-size:11px;line-height:1.1;outline:4px solid #fff}
+.stamp em{font-style:normal;font-size:24px}
+.hint{margin-top:30px;font:500 24px 'Caveat',cursive;animation:tw2 2s infinite}
+@keyframes tw2{50%{opacity:.45}}
+.cat{position:absolute;overflow:visible}
+.cat .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.cat .ear{transform-box:fill-box;transform-origin:bottom;animation:ear 6s infinite}
+@keyframes ear{0%,86%,94%,100%{rotate:0deg}90%{rotate:-10deg}}
+.peeker{width:130px;left:50%;margin-left:-65px;bottom:100%;margin-bottom:-12px;z-index:5;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{translate:0 5px}}
+</style>
+<main>
+  <h1>You’ve got mail</h1>
+  <div class="wrap">
+    <svg class="cat peeker" viewBox="0 0 130 96" role="img" aria-label="A grey-blue cat peeking over the envelope">
+      <path class="ear" d="M24 50L22 6L58 26Z" fill="#48597a"/><path class="ear" d="M106 50L108 6L72 26Z" fill="#48597a"/>
+      <path d="M29 34L28 17L45 27Z M101 34L102 17L85 27Z" fill="#f2b8c6"/>
+      <ellipse cx="65" cy="58" rx="45" ry="36" fill="#48597a"/>
+      <g class="eye"><ellipse cx="46" cy="56" rx="9" ry="11" fill="#9ee0ff"/><ellipse cx="46" cy="57" rx="4.5" ry="8" fill="#0d1730"/><circle cx="49" cy="51" r="2.8" fill="#fff"/></g>
+      <g class="eye"><ellipse cx="84" cy="56" rx="9" ry="11" fill="#9ee0ff"/><ellipse cx="84" cy="57" rx="4.5" ry="8" fill="#0d1730"/><circle cx="87" cy="51" r="2.8" fill="#fff"/></g>
+      <path d="M62 68h6l-3 4z" fill="#f2b8c6"/><path d="M57 76q4 4 8-3q4 7 8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M8 62l24 4M8 76l24-4M122 62l-24 4M122 76l-24-4" stroke="#fff" stroke-width="1" opacity=".7"/>
+      <ellipse cx="34" cy="90" rx="13" ry="8" fill="#fff"/><ellipse cx="96" cy="90" rx="13" ry="8" fill="#fff"/>
+    </svg>
+    <button class="env" id="env" aria-label="Open the letter">
+      <span class="peek"></span>
+      <svg viewBox="0 0 300 200" preserveAspectRatio="none"><path d="M0 0L150 115L0 200Z" fill="#dcebff"/><path d="M300 0L150 115L300 200Z" fill="#dcebff"/><path d="M0 200L150 95L300 200Z" fill="#eef6ff"/></svg>
+      <span class="flap"></span>
+      <span class="seal"><svg style="position:static;width:34px;height:34px" viewBox="0 0 40 40" fill="#fff"><ellipse cx="20" cy="27" rx="10" ry="8"/><circle cx="7" cy="18" r="4.2"/><circle cx="15" cy="10" r="4.4"/><circle cx="26" cy="10" r="4.4"/><circle cx="33" cy="18" r="4.2"/></svg></span>
+      <span class="stamp" style="right:-8px;top:-22px;rotate:8deg"><span><em>☾</em>moon post</span></span>
+      <span class="stamp" style="left:-10px;top:-16px;rotate:-10deg"><span><em>✿</em>for you</span></span>
+    </button>
+  </div>
+  <p class="hint">tap the seal to open</p>
+</main>
+
+<style>
+#letter{background:#fffaf0;border-radius:18px;position:fixed;inset:3.5dvh 4vw;max-width:680px;margin:auto;z-index:10;visibility:hidden;opacity:0;transform:translateY(60px) scale(.85);transition:.6s cubic-bezier(.2,.9,.3,1.2),visibility 0s .6s;color:#1b2b52}
+body.open #letter{visibility:visible;opacity:1;transform:none;transition:.6s cubic-bezier(.2,.9,.3,1.2)}
+.paper{position:relative;height:calc(100% - 92px);overflow-y:auto;border-radius:18px;background:#fffaf0;box-shadow:0 30px 70px #050d2a99;padding:104px 26px 24px;border:8px solid transparent;background:linear-gradient(#fffaf0,#fffaf0) padding-box,repeating-linear-gradient(135deg,#2e62ad 0 14px,#fffaf0 14px 22px,#9cc6f5 22px 36px,#fffaf0 36px 44px) border-box}
+.paper h2{font-size:34px;margin-bottom:8px}
+.paper p{font:500 24px/1.5 'Caveat',cursive;margin-top:16px;opacity:0;transform:translateY(12px);transition:.7s}
+body.open .paper p{opacity:1;transform:none}
+.close{position:absolute;left:50%;translate:-50%;bottom:18px;background:#1f4a8f;color:#fff;border-radius:30px;padding:10px 24px;font:700 20px 'Caveat',cursive}
+.postmark{position:absolute;top:24px;left:24px;width:74px;height:74px;border:2px solid #2e62ad99;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:12px;color:#2e62ad;rotate:-14deg;box-shadow:inset 0 0 0 4px #fffaf0,inset 0 0 0 5px #2e62ad66}
+.loaf{width:92px;right:12px;bottom:14px;cursor:pointer}
+.tail{transform-origin:82px 58px;animation:wag 2.4s ease-in-out infinite}
+@keyframes wag{50%{rotate:-22deg}}
+.breathe{transform-origin:50px 70px;animation:br 3s ease-in-out infinite}
+@keyframes br{50%{scale:1.03 1.05}}
+</style>
+<section id="letter" aria-label="Your letter">
+  <div class="paper" id="paper">
+    <div class="postmark" aria-hidden="true">MOON<br>POST<br>★</div>
+    <span class="stamp" style="right:22px;top:22px;rotate:7deg" aria-hidden="true"><span><em>★</em>meow</span></span>
+    <span class="stamp" style="right:84px;top:30px;rotate:-6deg" aria-hidden="true"><span><em>♡</em>love</span></span>
+    <h2>Dear Roxx,</h2>
+    <p>I could have sent a text, but you deserve something you actually get to open.</p>
+    <p>You joined the server very late, yet I can't believe our vibes matched this much. You're the person I interacted with the most on the server, Discord said it too!</p>
+    <p>I truly can't believe how unexpected this server was. It's so fun interacting with new people without knowing their identities.</p>
+    <p>I want to let you know how grateful I am to you. Thank you for making me laugh. I know life is difficult for you now, and I hope everything turns out well. I hope you find your path.</p>
+    <p>Life gets really difficult sometimes, but it teaches us a lot. Just know that we are here for you, always.</p>
+    <p>Thank you for the laughs, and the random conversations.</p>
+    <p>P.S. I hope we all have a reunion one day.</p>
+    <p>With all the warmth,<br>Happy New Year<br>Silkypin</p>
+  </div>
+  <svg class="cat loaf" viewBox="0 0 110 80" id="loaf" role="button" tabindex="0" aria-label="Pet the sleepy cat">
+    <path class="tail" d="M82 66C108 70 112 40 96 34" fill="none" stroke="#48597a" stroke-width="10" stroke-linecap="round"/>
+    <g class="breathe"><ellipse cx="54" cy="58" rx="40" ry="20" fill="#48597a"/>
+    <path class="ear" d="M14 40L14 14L34 28Z" fill="#48597a"/><path class="ear" d="M58 40L58 14L38 28Z" fill="#48597a"/>
+    <ellipse cx="36" cy="46" rx="25" ry="21" fill="#53668a"/>
+    <path d="M22 45q5 5 10 0M41 45q5 5 10 0M32 55q4 3 4-1q0 4 4 1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="22" cy="54" rx="4" ry="2.5" fill="#f2b8c6"/><ellipse cx="51" cy="54" rx="4" ry="2.5" fill="#f2b8c6"/></g>
+  </svg>
+  <button class="close" id="close">fold it back</button>
+</section>
+
+<style>.pop{position:fixed;z-index:20;pointer-events:none;font-size:24px;color:#ff8fb1;animation:pop 1.3s ease-out forwards}@keyframes pop{to{transform:translate(var(--x),-130px) scale(1.5);opacity:0}}</style>
+<script>
+const $=s=>document.querySelector(s),fx=$('#fx'),r=Math.random;
+for(let i=0;i<60;i++){const s=document.createElement('i'),z=1+r()*2.5;s.style.cssText=`left:${r()*100}%;top:${r()*75}%;width:${z}px;height:${z}px;animation-delay:${-r()*3}s`;fx.append(s)}
+for(let i=0;i<14;i++){const h=document.createElement('b');h.textContent=['♡','✦','🐾','✿'][i%4];h.style.cssText=`left:${r()*100}%;font-size:${12+r()*14}px;animation-duration:${10+r()*10}s;animation-delay:${-r()*20}s`;fx.append(h)}
+function hearts(x,y,n){for(let i=0;i<n;i++){const h=document.createElement('span');h.className='pop';h.textContent=r()>.3?'♥':'✦';h.style.cssText=`left:${x}px;top:${y}px;--x:${(r()-.5)*180}px;animation-delay:${r()*.3}s`;document.body.append(h);setTimeout(()=>h.remove(),1800)}}
+const env=$('#env'),lines=document.querySelectorAll('.paper p');
+lines.forEach((p,i)=>p.dataset.d=(.5+i*.7)+'s');
+let timer;
+env.onclick=()=>{if(env.classList.contains('opening'))return;env.classList.add('opening');const b=env.getBoundingClientRect();hearts(b.left+b.width/2,b.top+b.height/2,16);
+timer=setTimeout(()=>{$('#paper').scrollTop=0;lines.forEach(p=>p.style.transitionDelay=p.dataset.d);document.body.classList.add('open')},1200)};
+$('#close').onclick=()=>{clearTimeout(timer);document.body.classList.remove('open');lines.forEach(p=>p.style.transitionDelay='0s');env.classList.remove('opening')};
+const pet=()=>{const b=$('#loaf').getBoundingClientRect();hearts(b.left+b.width/2,b.top,8)};
+$('#loaf').onclick=pet;$('#loaf').onkeydown=e=>{if(e.key==='Enter')pet()};
+$('.peeker').onclick=e=>hearts(e.clientX,e.clientY,7);
+</script>
+</body>
+</html>
